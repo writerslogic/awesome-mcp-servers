@@ -5101,3 +5101,7 @@ Now Claude can answer questions about writing MCP servers and how they work
 ## License
 
 [See the license for terms of use.](LICENSE)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)

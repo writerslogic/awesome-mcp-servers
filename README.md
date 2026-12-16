@@ -5093,3 +5093,11 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## License
+
+[See the license for terms of use.](LICENSE)
